@@ -85,3 +85,23 @@ The project includes five pytest tests covering:
 
 This project is developed for educational
 and authorized file integrity monitoring.
+
+## Project Screenshots
+
+### 1. Baseline Creation
+![Baseline Creation](screenshots/baseline.png)
+
+### 2. File Change Detection
+![Change Detection](screenshots/change-detection.png)
+
+### 3. Pytest Results
+![Pytest Results](screenshots/pytest-results.png)
+
+### 4. JSON Baseline
+![JSON Baseline](screenshots/baseline-json.png)
+
+---
+## Project Evidence
+
+The screenshots above demonstrate the actual
+execution and testing of the FileWatch tool.
