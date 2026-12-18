@@ -89,16 +89,17 @@ and authorized file integrity monitoring.
 ## Project Screenshots
 
 ### 1. Baseline Creation
-![Baseline Creation](screenshots/baseline.png)
+![Baseline Creation](screenshots/baseline.jpeg)
 
 ### 2. File Change Detection
-![Change Detection](screenshots/change-detection.png)
+![Change Detection](screenshots/change-detection1.jpeg)
+![Change Detection](screenshots/change-detection2.jpeg)
 
 ### 3. Pytest Results
-![Pytest Results](screenshots/pytest-results.png)
+![Pytest Results](screenshots/pytest-results.jpeg)
 
 ### 4. JSON Baseline
-![JSON Baseline](screenshots/baseline-json.png)
+![JSON Baseline](screenshots/baseline-json.jpeg)
 
 ---
 ## Project Evidence
